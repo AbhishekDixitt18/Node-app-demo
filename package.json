@@ -1,12 +1,17 @@
 {
   "name": "hello-world-eb-docker",
   "version": "1.0.0",
-  "description": "A simple Dockerized Hello World app for Elastic Beanstalk",
+  "description": "Express app in Docker for Elastic Beanstalk",
   "main": "app.js",
   "scripts": {
-    "start": "node app.js"
+    "start": "node ./bin/www"
   },
   "dependencies": {
-    "express": "^4.17.1"
+    "cookie-parser": "~1.4.7",
+    "debug": "~2.6.9",
+    "express": "^4.21.2",
+    "http-errors": "~2.0.0",
+    "jade": "~1.11.0",
+    "morgan": "~1.10.0"
   }
 }
